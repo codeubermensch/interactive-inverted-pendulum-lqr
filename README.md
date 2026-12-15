@@ -136,32 +136,31 @@ This model is used for controller design and system analysis.
 
 ## 4. Designing the LQR Controller
 
-The Linear Quadratic Regulator is an optimal state-feedback control technique.
+The Linear Quadratic Regulator (LQR) is an optimal state-feedback control technique.
 
 Rather than manually deciding the controller gains, LQR calculates an appropriate feedback gain matrix `K` by minimising a quadratic cost function.
 
-\[
-J=\int_0^\infty
-(X^TQX+u^TRu)\,dt
-\]
+$$
+J = \int_0^\infty \left(X^T Q X + u^T R u\right)\,dt
+$$
 
 The resulting feedback control law is:
 
-\[
-u=-KX
-\]
+$$
+u = -KX
+$$
 
-For this project, cart-position tracking is also incorporated:
+For this project, cart-position tracking is also incorporated. The controller uses the position error relative to the desired cart position:
 
-\[
-u=-K
+$$
+u = -K
 \begin{bmatrix}
 x-x_{\mathrm{ref}}\\
 \dot{x}\\
 \theta\\
 \dot{\theta}
 \end{bmatrix}
-\]
+$$
 
 ### Understanding Q and R
 
