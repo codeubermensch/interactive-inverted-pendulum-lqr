@@ -81,13 +81,13 @@ The system is represented using four state variables:
 
 The state-space representation is:
 
-\[
-\dot{X}=AX+Bu
-\]
+$$
+\dot{X} = AX + Bu
+$$
 
-\[
-Y=CX+Du
-\]
+$$
+Y = CX + Du
+$$
 
 where:
 
@@ -100,35 +100,35 @@ where:
 
 The implemented model uses:
 
-\[
+$$
 A =
 \begin{bmatrix}
-0&1&0&0\\
-0&-b/M&-mg/M&0\\
-0&0&0&1\\
-0&b/(Ml)&(M+m)g/(Ml)&0
+0 & 1 & 0 & 0 \\
+0 & -b/M & -mg/M & 0 \\
+0 & 0 & 0 & 1 \\
+0 & b/(Ml) & (M+m)g/(Ml) & 0
 \end{bmatrix}
-\]
+$$
 
-\[
+$$
 B =
 \begin{bmatrix}
-0\\
-1/M\\
-0\\
+0 \\
+1/M \\
+0 \\
 -1/(Ml)
 \end{bmatrix}
-\]
+$$
 
 The output matrix selects cart position and pendulum angle:
 
-\[
+$$
 C =
 \begin{bmatrix}
-1&0&0&0\\
-0&0&1&0
+1 & 0 & 0 & 0 \\
+0 & 0 & 1 & 0
 \end{bmatrix}
-\]
+$$
 
 This model is used for controller design and system analysis.
 
