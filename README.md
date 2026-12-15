@@ -16,7 +16,7 @@ Instead of just watching a controller work, you can experiment with its design: 
 
 <!-- Replace VIDEO_ID with your actual YouTube video ID -->
 
-[![Watch the interactive LQR simulation](https://img.youtube.com/vi/VIDEO_ID/hqdefault.jpg)](https://www.youtube.com/watch?v=VIDEO_ID)
+[![Watch the interactive LQR simulation](https://img.youtube.com/vi/S7dHUZ1nU7w/hqdefault.jpg)](https://www.youtube.com/watch?v=S7dHUZ1nU7w)
 
 *Click the thumbnail to watch the complete simulation.*
 
