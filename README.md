@@ -169,9 +169,8 @@ This is where the interactive part of the project becomes interesting.
 The weighting matrix `Q` is defined as:
 
 $$
-Q=\operatorname{diag}(q_1,q_2,q_3,q_4)
+Q = \mathrm{diag}(q_1, q_2, q_3, q_4)
 $$
-
 Each diagonal element determines how strongly the controller penalises a particular state.
 
 | Weight | What it penalises |
